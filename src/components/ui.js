@@ -22,7 +22,7 @@ import { useLanguage } from '../context/LanguageContext';
 export function PageShell({ children, contentStyle, showAppHeader = false, footer, scrollRef }) {
   const navigation = useNavigation();
   const { session } = useAuth();
-  const { language, toggleLanguage, t } = useLanguage();
+  const { t } = useLanguage();
   const colorScheme = useColorScheme();
   const insets = useSafeAreaInsets();
   const isTabScreen = navigation.getState()?.type === 'tab';
@@ -47,14 +47,6 @@ export function PageShell({ children, contentStyle, showAppHeader = false, foote
             {session ? t('signedInAs', { role: localizedRole }) : t('tagline')}
           </Text>
         </View>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={language === 'hi' ? 'Switch to English' : 'हिन्दी में बदलें'}
-          onPress={toggleLanguage}
-          style={({ pressed }) => [styles.langButton, pressed && styles.pressed]}
-        >
-          <Text style={styles.langButtonText}>{language === 'hi' ? 'EN' : 'हिं'}</Text>
-        </Pressable>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Open notifications and booking updates"

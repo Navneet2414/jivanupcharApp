@@ -6,9 +6,9 @@ import { Colors, Spacing } from '../constants/theme';
 export default function HelpCenterScreen({ navigation }) {
   const contactSupport = async () => {
     try {
-      await Linking.openURL('mailto:support@healthbooker.com?subject=Jivan%20Upchar%20support');
+      await Linking.openURL('mailto:jivanupcharsupport@gmail.com?subject=Jivan%20Upchar%20support');
     } catch {
-      Alert.alert('Email unavailable', 'Please email support@healthbooker.com for help.');
+      Alert.alert('Email unavailable', 'Please email jivanupcharsupport@gmail.com for help.');
     }
   };
 
@@ -19,7 +19,7 @@ export default function HelpCenterScreen({ navigation }) {
         <View style={styles.icon}><Feather name="mail" size={21} color={Colors.primary} /></View>
         <View style={styles.copy}>
           <Text style={styles.title}>Email our support team</Text>
-          <Text style={styles.body}>support@healthbooker.com</Text>
+          <Text style={styles.body}>jivanupcharsupport@gmail.com</Text>
         </View>
         <Feather name="chevron-right" size={19} color={Colors.textLight} />
       </Pressable>

@@ -108,7 +108,7 @@ export default function AboutScreen({ navigation }) {
       <SectionHeader title="Get in touch" />
       <InfoCard style={styles.contactCard}>
         <ContactRow icon="phone" label="Call us" value="+91 98765 43210" />
-        <ContactRow icon="mail" label="Email us" value="support@healthbooker.com" />
+        <ContactRow icon="mail" label="Email us" value="jivanupcharsupport@gmail.com" />
         <ContactRow icon="map-pin" label="Visit us" value="Mumbai · Delhi · Bangalore" />
       </InfoCard>
     </PageShell>

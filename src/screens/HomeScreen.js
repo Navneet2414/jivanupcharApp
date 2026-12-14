@@ -94,7 +94,10 @@ export default function HomeScreen({ navigation }) {
   const displayName = session?.role === 'doctor' && localizedRawName && !/^(dr\.?\s|डॉ\.)/i.test(localizedRawName)
     ? `${language === 'hi' ? 'डॉ.' : 'Dr.'} ${localizedRawName}`
     : localizedRawName;
-  const baseServices = serviceKeys.map((item) => ({ ...item, title: t(item.titleKey) }));
+  const baseServices = [
+    { title: language === 'hi' ? 'AI स्वास्थ्य सहायक' : 'AI Health Assistant', icon: 'message-circle', tab: 'HealthAssistant', color: Colors.primaryLight, iconColor: Colors.primary },
+    ...serviceKeys.map((item) => ({ ...item, title: t(item.titleKey) })),
+  ];
   const homeServices = session?.role === 'user'
     ? [{ title: t('serviceMyBookings'), icon: 'clipboard', tab: 'MyBookings', color: Colors.accentLight, iconColor: Colors.accent }, ...baseServices]
     : baseServices;

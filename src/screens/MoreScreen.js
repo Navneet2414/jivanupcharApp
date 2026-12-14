@@ -48,6 +48,7 @@ export default function MoreScreen({ navigation }) {
     { title: t('settingsTitle'), description: t('settingsDesc'), icon: 'settings', route: 'Settings' },
   ];
   const localizedSupportLinks = [
+    { title: language === 'hi' ? 'AI स्वास्थ्य सहायक' : 'AI Health Assistant', description: language === 'hi' ? 'लक्षण, दिनचर्या और स्वास्थ्य से जुड़े सवाल पूछें' : 'Ask about symptoms, routines, and wellness', icon: 'message-circle', route: 'HealthAssistant' },
     { title: t('helpCenterTitle'), description: t('helpCenterDesc'), icon: 'help-circle', route: 'HelpCenter' },
     { title: t('emergencyCareLinkTitle'), description: t('emergencyCareLinkDesc'), icon: 'phone-call', route: 'EmergencyCare' },
   ];

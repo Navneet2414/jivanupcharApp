@@ -20,11 +20,10 @@
       },
       "package": "com.healthbooster.app",
       "permissions": [
-        "ACCESS_COARSE_LOCATION",
-        "ACCESS_FINE_LOCATION",
-        "CAMERA",
-        "READ_EXTERNAL_STORAGE",
-        "WRITE_EXTERNAL_STORAGE"
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
       ]
     },
     "web": {
@@ -51,7 +50,13 @@
         }
       ],
       "expo-secure-store",
-      "expo-sharing"
-    ]
+      "expo-sharing",
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "33a32a68-1a81-44a6-8535-ed56624b4711"
+      }
+    }
   }
 }

@@ -12,6 +12,7 @@ import {
   Alert,
   Image,
   KeyboardAvoidingView,
+  Linking,
   Platform,
   Pressable,
   ScrollView,
@@ -229,7 +230,16 @@ export default function HealthAssistantScreen({ navigation }) {
       if (!perm.granted) {
         Alert.alert(
           isHi ? 'माइक्रोफ़ोन अनुमति चाहिए' : 'Microphone permission needed',
-          isHi ? 'आवाज़ से सवाल पूछने के लिए माइक्रोफ़ोन की अनुमति दें।' : 'Allow microphone access to use voice chat.',
+          isHi
+            ? 'आवाज़ से सवाल पूछने के लिए सेटिंग्स में जाकर माइक्रोफ़ोन की अनुमति दें।'
+            : 'Allow microphone access in Settings to use voice chat.',
+          [
+            { text: isHi ? 'रद्द करें' : 'Cancel', style: 'cancel' },
+            {
+              text: isHi ? 'सेटिंग्स खोलें' : 'Open Settings',
+              onPress: () => Linking.openSettings().catch(() => {}),
+            },
+          ],
         );
         return;
       }
